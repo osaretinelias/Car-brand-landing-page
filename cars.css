@@ -37,15 +37,29 @@ main {
 }
 main img{
     width: 60%;
-    
     max-height: 500px;
 }
+
+/*cards section*/
+.card {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin: 15px;
+    box-shadow: 3px 3px 10px;
+}
+.card img{
+    width: 300px;
+    height: 300px;
+}
+
+/* footer styling*/
 .footer-container{
     background-color: rgba(36, 1, 1, 0.959);
     color: white;
 }
 @media (max-width: 550px) {
-   .card{
-    width: 32%;
+   main img{
+    object-fit: cover;
    }
 }
